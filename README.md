@@ -89,3 +89,41 @@ streamlit run app.py
 
 ## Out of Scope / Future Improvements
 - Sign-language recognition, dynamic motion gestures, two-handed gestures, cloud accounts, and clinical EHR integrations remain intentionally outside the core prototype scope.
+
+---
+
+## Prerequisites
+
+Before running CareGesture locally, ensure you have:
+
+- Python 3 installed.
+- Node.js and npm installed for the React frontend.
+- Git installed.
+- A webcam for live hand landmark detection.
+- VS Code or another code editor.
+
+## Troubleshooting
+
+| Problem | Suggested Solution |
+|---|---|
+| Python module not found | Activate the virtual environment and install requirements. |
+| Webcam not detected | Check camera permissions and ensure the camera is available. |
+| Streamlit command not found | Run `pip install -r requirements.txt` again. |
+| Tests cannot be discovered | Run the test command from the `CareGesture_Python` directory. |
+| Frontend dependencies missing | Install dependencies using the project's package manager. |
+
+## Contribution Guidelines
+
+Contributions that improve CareGesture are welcome.
+
+1. Fork the repository.
+2. Create a separate branch for your changes.
+3. Make focused and meaningful improvements.
+4. Test your changes before submitting.
+5. Commit your changes with a descriptive message.
+6. Open a Pull Request explaining your contribution.
+
+Please avoid committing real patient information, identifiable camera footage, or sensitive medical data.
+
+---
+
